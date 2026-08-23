@@ -1,0 +1,1 @@
+""" atlas-image-hasher-glow tool for profile 0005."""\nPROJECT = "atlas-image-hasher-glow"\nPROFILE = "0005"\n\ndef run(value):\n    return {"project": PROJECT, "profile": PROFILE, "value": value}\n\nif __name__ == "__main__":\n    print(run("ready"))
